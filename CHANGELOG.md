@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.5.1 - 2026-12-02
+
+- Fixed extension activation failing and leaving the Previewer tab loading after installing the VSIX
+
+～～～
+
+- 修复安装 VSIX 后扩展激活失败，导致 Previewer 标签页一直加载的问题
+
 ## 0.5.0 - 2026-11-25
 
 - Markdown task checkboxes now update the matching source marker in quotes, nested lists and tables. Nested alerts and colliding heading anchors also render correctly.
